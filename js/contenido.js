@@ -44,7 +44,7 @@ window.CHIRU = {
     { red: "X / Twitter", usuario: "@chipelovers", link: "https://x.com/chipelovers" },
     { red: "Instagram",   usuario: "@chirunation", link: "https://www.instagram.com/chirunation/" },
     { red: "TikTok",      usuario: "@chirunation", link: "https://www.tiktok.com/@chirunation" },
-    { red: "WhatsApp",    usuario: "grupo",        link: "https://chat.whatsapp.com/ExWVOmNLF0mB06kdusrFja" },
+    // { red: "WhatsApp",    usuario: "grupo",        link: "https://chat.whatsapp.com/ExWVOmNLF0mB06kdusrFja" },
     { red: "Discord",     usuario: "servidor",     link: "https://discord.gg/9dZywuHEe" },
   ],
 
